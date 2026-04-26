@@ -1,5 +1,7 @@
 # 14 Temperance / 節制
 
+![14 Temperance / 節制](https://raw.githubusercontent.com/hnsol/draw-tarot/main/assets/images/RWS_Tarot_14_Temperance.jpg)
+
 ## 概要
 
 節制は、調整、混合、回復を思わせるカードです。死神が終わりや切断を示すなら、節制はそのあとに残ったものを少しずつ混ぜ合わせ、新しい均衡を探すカードに見えます。

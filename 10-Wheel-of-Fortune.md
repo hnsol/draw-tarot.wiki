@@ -1,5 +1,7 @@
 # 10 Wheel of Fortune / 運命の輪
 
+![10 Wheel of Fortune / 運命の輪](https://raw.githubusercontent.com/hnsol/draw-tarot/main/assets/images/RWS_Tarot_10_Wheel_of_Fortune.jpg)
+
 ## 概要
 
 運命の輪は、変化、周期、流れを思わせるカードです。隠者が自分の内側に灯る光を見つめるカードだとすれば、運命の輪では、個人の意志を超えた大きな動きが前面に出てきます。

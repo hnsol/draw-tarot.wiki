@@ -1,5 +1,7 @@
 # 12 Hanged Man / 吊るされた男
 
+![12 Hanged Man / 吊るされた男](https://raw.githubusercontent.com/hnsol/draw-tarot/main/assets/images/RWS_Tarot_12_Hanged_Man.jpg)
+
 ## 概要
 
 吊るされた男は、停止、視点の反転、受容を思わせるカードです。正義がまっすぐに見極めるカードだとすれば、吊るされた男は、その直線的な見方をいったん逆さにするカードに見えます。

@@ -1,5 +1,7 @@
 # 08 Strength / 力
 
+![08 Strength / 力](https://raw.githubusercontent.com/hnsol/draw-tarot/main/assets/images/RWS_Tarot_08_Strength.jpg)
+
 ## 概要
 
 力は、穏やかな強さ、忍耐、内なる衝動との関係を思わせるカードです。ここでの力は、押さえつける腕力というより、荒々しいものと共にいる能力に近いかもしれません。

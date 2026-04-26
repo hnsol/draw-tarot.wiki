@@ -1,5 +1,7 @@
 # 03 Empress / 女帝
 
+![03 Empress / 女帝](https://raw.githubusercontent.com/hnsol/draw-tarot/main/assets/images/RWS_Tarot_03_Empress.jpg)
+
 ## 概要
 
 女帝は、豊かさ、感性、育つものを思わせるカードです。女教皇が内側に秘めた知を守る存在だとすれば、女帝は、その内側のものが自然や身体や関係の中でふくらんでいく姿に見えます。

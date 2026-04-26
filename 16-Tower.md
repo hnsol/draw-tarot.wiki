@@ -1,5 +1,7 @@
 # 16 Tower / 塔
 
+![16 Tower / 塔](https://raw.githubusercontent.com/hnsol/draw-tarot/main/assets/images/RWS_Tarot_16_Tower.jpg)
+
 ## 概要
 
 塔は、崩壊、衝撃、虚構の破壊を思わせるカードです。悪魔が見えない鎖や執着を示すなら、塔はそれを含んだ構造が外から壊される場面に見えます。

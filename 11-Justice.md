@@ -1,5 +1,7 @@
 # 11 Justice / 正義
 
+![11 Justice / 正義](https://raw.githubusercontent.com/hnsol/draw-tarot/main/assets/images/RWS_Tarot_11_Justice.jpg)
+
 ## 概要
 
 正義は、判断、公正、均衡、責任を思わせるカードです。運命の輪が大きな流れや変化を示すなら、正義はその流れの中で、何をどう見極めるかを問うカードに見えます。

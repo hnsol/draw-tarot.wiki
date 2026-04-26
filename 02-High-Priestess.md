@@ -1,5 +1,7 @@
 # 02 High Priestess / 女教皇
 
+![02 High Priestess / 女教皇](https://raw.githubusercontent.com/hnsol/draw-tarot/main/assets/images/RWS_Tarot_02_High_Priestess.jpg)
+
 ## 概要
 
 女教皇は、表に出ない知、沈黙、直観を思わせるカードです。魔術師が目の前の道具を使って外へ働きかける存在だとすれば、女教皇は、まだ語られないものを内側に保つ存在に見えます。

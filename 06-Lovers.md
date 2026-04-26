@@ -1,5 +1,7 @@
 # 06 Lovers / 恋人
 
+![06 Lovers / 恋人](https://raw.githubusercontent.com/hnsol/draw-tarot/main/assets/images/RWS_Tarot_06_Lovers.jpg)
+
 ## 概要
 
 恋人は、愛や結びつきだけでなく、選択、価値観、関係の中で見えてくる自分を思わせるカードです。単に誰かと出会うカードというより、「何を選ぶことで自分になるのか」を問うカードにも見えます。

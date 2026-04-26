@@ -1,5 +1,7 @@
 # 19 Sun / 太陽
 
+![19 Sun / 太陽](https://raw.githubusercontent.com/hnsol/draw-tarot/main/assets/images/RWS_Tarot_19_Sun.jpg)
+
 ## 概要
 
 太陽は、明快さ、生命力、喜び、開放感を思わせるカードです。月の不確かな光のあと、太陽では物事が明るく照らされ、見通しがよくなるように感じられます。

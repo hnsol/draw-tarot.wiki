@@ -1,5 +1,7 @@
 # 07 Chariot / 戦車
 
+![07 Chariot / 戦車](https://raw.githubusercontent.com/hnsol/draw-tarot/main/assets/images/RWS_Tarot_07_Chariot.jpg)
+
 ## 概要
 
 戦車は、前進、意志、制御を思わせるカードです。恋人で何かを選んだあと、その選択を抱えて進む力として現れているようにも見えます。

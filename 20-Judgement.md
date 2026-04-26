@@ -1,5 +1,7 @@
 # 20 Judgement / 審判
 
+![20 Judgement / 審判](https://raw.githubusercontent.com/hnsol/draw-tarot/main/assets/images/RWS_Tarot_20_Judgement.jpg)
+
 ## 概要
 
 審判は、覚醒、再評価、呼びかけ、更新を思わせるカードです。太陽が生命力や明快さを示すなら、審判ではその光の中で、過去の意味をもう一度見直す場面に入るように見えます。

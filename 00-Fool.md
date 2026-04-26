@@ -1,5 +1,7 @@
 # 00 Fool / 愚者
 
+![00 Fool / 愚者](https://raw.githubusercontent.com/hnsol/draw-tarot/main/assets/images/RWS_Tarot_00_Fool.jpg)
+
 ## 概要
 
 愚者は、「始まり」や「自由」を思わせるカードです。ただし、それは単純に前向きな意味だけではなく、まだ何も決まっていない状態、足元が見えていない状態、名前のない可能性としても読めます。

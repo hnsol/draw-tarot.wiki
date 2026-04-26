@@ -1,5 +1,7 @@
 # 15 Devil / 悪魔
 
+![15 Devil / 悪魔](https://raw.githubusercontent.com/hnsol/draw-tarot/main/assets/images/RWS_Tarot_15_Devil.jpg)
+
 ## 概要
 
 悪魔は、執着、欲望、束縛、影を思わせるカードです。節制が流れを整えるカードだとすれば、悪魔はその流れが固まり、離れがたくなっている状態に見えます。

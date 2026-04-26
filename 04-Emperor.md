@@ -1,5 +1,7 @@
 # 04 Emperor / 皇帝
 
+![04 Emperor / 皇帝](https://raw.githubusercontent.com/hnsol/draw-tarot/main/assets/images/RWS_Tarot_04_Emperor.jpg)
+
 ## 概要
 
 皇帝は、構造、境界、責任を思わせるカードです。女帝が育つものを包み込むカードだとすれば、皇帝はそれを守るために形を与えるカードに見えます。

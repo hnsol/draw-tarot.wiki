@@ -1,5 +1,7 @@
 # 17 Star / 星
 
+![17 Star / 星](https://raw.githubusercontent.com/hnsol/draw-tarot/main/assets/images/RWS_Tarot_17_Star.jpg)
+
 ## 概要
 
 星は、希望、癒し、静かな導きを思わせるカードです。塔で大きな構造が崩れたあと、星では空が開け、静かな呼吸が戻ってくるように見えます。

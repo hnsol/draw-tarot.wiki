@@ -1,5 +1,7 @@
 # 05 Hierophant / 教皇
 
+![05 Hierophant / 教皇](https://raw.githubusercontent.com/hnsol/draw-tarot/main/assets/images/RWS_Tarot_05_Hierophant.jpg)
+
 ## 概要
 
 教皇は、伝統、教え、制度、共同体の知を思わせるカードです。皇帝が現実的な秩序や統治を表すなら、教皇は意味や価値の秩序を扱っているように見えます。

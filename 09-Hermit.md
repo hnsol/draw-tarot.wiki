@@ -1,5 +1,7 @@
 # 09 Hermit / 隠者
 
+![09 Hermit / 隠者](https://raw.githubusercontent.com/hnsol/draw-tarot/main/assets/images/RWS_Tarot_09_Hermit.jpg)
+
 ## 概要
 
 隠者は、孤独、探求、内なる光を思わせるカードです。外側の評価やにぎやかさから少し離れて、自分の中にある小さな灯りを確かめるような雰囲気があります。

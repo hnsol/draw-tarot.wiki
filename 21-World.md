@@ -1,5 +1,7 @@
 # 21 World / 世界
 
+![21 World / 世界](https://raw.githubusercontent.com/hnsol/draw-tarot/main/assets/images/RWS_Tarot_21_World.jpg)
+
 ## 概要
 
 世界は、完成、統合、全体性、次の始まりを思わせるカードです。審判で呼び起こされたものが、ここで一つのまとまりとして結ばれるように見えます。

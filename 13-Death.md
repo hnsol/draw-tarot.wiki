@@ -1,5 +1,7 @@
 # 13 Death / 死神
 
+![13 Death / 死神](https://raw.githubusercontent.com/hnsol/draw-tarot/main/assets/images/RWS_Tarot_13_Death.jpg)
+
 ## 概要
 
 死神は、終わり、変容、不可逆な変化を思わせるカードです。名前の強さに引っ張られがちですが、ここで描かれているのは単なる破滅というより、もう以前の形には戻れない変化かもしれません。

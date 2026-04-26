@@ -1,5 +1,7 @@
 # 01 Magician / 魔術師
 
+![01 Magician / 魔術師](https://raw.githubusercontent.com/hnsol/draw-tarot/main/assets/images/RWS_Tarot_01_Magician.jpg)
+
 ## 概要
 
 魔術師は、「何かを始める力」や「形にする意志」を思わせるカードです。愚者がまだ方向を定めないまま歩き出す存在だとすれば、魔術師は、その可能性を道具や言葉や行為へ変えていく存在に見えます。
