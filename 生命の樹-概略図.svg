@@ -1,7 +1,48 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1600" viewBox="0 0 1200 1600" role="img" aria-labelledby="title desc">
-  <title id="title">生命の樹の概略図</title>
-  <desc id="desc">左に峻厳の柱、中央に均衡の柱、右に慈悲の柱を置き、22本の小径に大アルカナ名を添えた概略図。</desc>
-  <style>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="1200"
+   height="1600"
+   viewBox="0 0 1200 1600"
+   role="img"
+   aria-labelledby="title desc"
+   version="1.1"
+   id="svg242"
+   sodipodi:docname="生命の樹-概略図.svg"
+   inkscape:version="1.2.2 (b0a84865, 2022-12-01)"
+   inkscape:export-filename="生命の樹-概略図.png"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs246" />
+  <sodipodi:namedview
+     id="namedview244"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     showgrid="false"
+     inkscape:zoom="0.65312309"
+     inkscape:cx="408.03947"
+     inkscape:cy="757.1314"
+     inkscape:window-width="1915"
+     inkscape:window-height="1191"
+     inkscape:window-x="197"
+     inkscape:window-y="46"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="svg242" />
+  <title
+     id="title">生命の樹の概略図</title>
+  <desc
+     id="desc">左に峻厳の柱、中央に均衡の柱、右に慈悲の柱を置き、22本の小径に大アルカナ名を添えた概略図。</desc>
+  <style
+     id="style4">
     .bg { fill: #fbfaf7; }
     .pillar { stroke-width: 8; stroke-linecap: round; opacity: .36; }
     .left { stroke: #b35a5a; }
@@ -17,140 +58,674 @@
     .pathBox { fill: #fbfaf7; stroke: #8c8478; stroke-width: 2; rx: 8; opacity: .94; }
     .pathText { font-size: 17px; font-weight: 700; fill: #3a342e; font-family: sans-serif; text-anchor: middle; dominant-baseline: central; }
   </style>
-  <rect class="bg" width="1200" height="1600"/>
-
-  <text class="label pillarLabel" x="260" y="70">峻厳の柱</text>
-  <text class="label sub" x="260" y="102">左</text>
-  <text class="label pillarLabel" x="600" y="70">均衡の柱</text>
-  <text class="label sub" x="600" y="112">中央</text>
-  <text class="label pillarLabel" x="940" y="70">慈悲の柱</text>
-  <text class="label sub" x="940" y="102">右</text>
-
-  <line class="pillar left" x1="260" y1="180" x2="260" y2="980"/>
-  <line class="pillar middle" x1="600" y1="190" x2="600" y2="1400"/>
-  <line class="pillar right" x1="940" y1="180" x2="940" y2="980"/>
-
+  <rect
+     class="bg"
+     width="1200"
+     height="1600"
+     id="rect6" />
+  <text
+     class="label pillarLabel"
+     x="260"
+     y="60"
+     id="text8">峻厳の柱</text>
+  <text
+     class="label sub"
+     x="260"
+     y="85.921875"
+     id="text10">左</text>
+  <text
+     class="label pillarLabel"
+     x="600"
+     y="60"
+     id="text12">均衡の柱</text>
+  <text
+     class="label sub"
+     x="600"
+     y="86"
+     id="text14">中央</text>
+  <text
+     class="label pillarLabel"
+     x="940"
+     y="60"
+     id="text16">慈悲の柱</text>
+  <text
+     class="label sub"
+     x="940"
+     y="85.921875"
+     id="text18">右</text>
+  <line
+     class="pillar left"
+     x1="260"
+     y1="180"
+     x2="260"
+     y2="980"
+     id="line20" />
+  <line
+     class="pillar middle"
+     x1="600"
+     y1="190"
+     x2="600"
+     y2="1400"
+     id="line22" />
+  <line
+     class="pillar right"
+     x1="940"
+     y1="180"
+     x2="940"
+     y2="980"
+     id="line24" />
   <!-- 22 paths used by this wiki -->
-  <line class="path" x1="600" y1="180" x2="940" y2="340"/>
-  <line class="path" x1="600" y1="180" x2="260" y2="340"/>
-  <line class="path" x1="600" y1="180" x2="600" y2="660"/>
-  <line class="path" x1="940" y1="340" x2="260" y2="340"/>
-  <line class="path" x1="940" y1="340" x2="600" y2="660"/>
-  <line class="path" x1="940" y1="340" x2="940" y2="660"/>
-  <line class="path" x1="260" y1="340" x2="600" y2="660"/>
-  <line class="path" x1="260" y1="340" x2="260" y2="660"/>
-  <line class="path" x1="940" y1="660" x2="260" y2="660"/>
-  <line class="path" x1="940" y1="660" x2="600" y2="660"/>
-  <line class="path" x1="940" y1="660" x2="940" y2="980"/>
-  <line class="path" x1="260" y1="660" x2="600" y2="660"/>
-  <line class="path" x1="260" y1="660" x2="260" y2="980"/>
-  <line class="path" x1="600" y1="660" x2="940" y2="980"/>
-  <line class="path" x1="600" y1="660" x2="260" y2="980"/>
-  <line class="path" x1="600" y1="660" x2="600" y2="1210"/>
-  <line class="path" x1="940" y1="980" x2="260" y2="980"/>
-  <line class="path" x1="940" y1="980" x2="600" y2="1210"/>
-  <line class="path" x1="940" y1="980" x2="600" y2="1400"/>
-  <line class="path" x1="260" y1="980" x2="600" y2="1210"/>
-  <line class="path" x1="260" y1="980" x2="600" y2="1400"/>
-  <line class="path" x1="600" y1="1210" x2="600" y2="1400"/>
-
-  <g>
-    <rect class="pathBox" x="722" y="222" width="92" height="32"/>
-    <text class="pathText" x="768" y="238">0 愚者</text>
-    <rect class="pathBox" x="386" y="222" width="92" height="32"/>
-    <text class="pathText" x="432" y="238">1 魔術師</text>
-    <rect class="pathBox" x="650" y="396" width="98" height="32"/>
-    <text class="pathText" x="699" y="412">2 女教皇</text>
-    <rect class="pathBox" x="554" y="302" width="92" height="32"/>
-    <text class="pathText" x="600" y="318">3 女帝</text>
-    <rect class="pathBox" x="744" y="488" width="92" height="32"/>
-    <text class="pathText" x="790" y="504">4 皇帝</text>
-    <rect class="pathBox" x="978" y="492" width="92" height="32"/>
-    <text class="pathText" x="1024" y="508">5 教皇</text>
-    <rect class="pathBox" x="362" y="488" width="92" height="32"/>
-    <text class="pathText" x="408" y="504">6 恋人</text>
-    <rect class="pathBox" x="128" y="492" width="92" height="32"/>
-    <text class="pathText" x="174" y="508">7 戦車</text>
-    <rect class="pathBox" x="646" y="520" width="92" height="32"/>
-    <text class="pathText" x="692" y="536">8 力</text>
-    <rect class="pathBox" x="724" y="632" width="92" height="32"/>
-    <text class="pathText" x="770" y="648">9 隠者</text>
-    <rect class="pathBox" x="970" y="810" width="116" height="32"/>
-    <text class="pathText" x="1028" y="826">10 運命の輪</text>
-    <rect class="pathBox" x="384" y="632" width="92" height="32"/>
-    <text class="pathText" x="430" y="648">11 正義</text>
-    <rect class="pathBox" x="42" y="810" width="150" height="32"/>
-    <text class="pathText" x="117" y="826">12 吊るされた男</text>
-    <rect class="pathBox" x="726" y="810" width="92" height="32"/>
-    <text class="pathText" x="772" y="826">13 死神</text>
-    <rect class="pathBox" x="682" y="886" width="92" height="32"/>
-    <text class="pathText" x="728" y="902">14 節制</text>
-    <rect class="pathBox" x="384" y="810" width="92" height="32"/>
-    <text class="pathText" x="430" y="826">15 悪魔</text>
-    <rect class="pathBox" x="498" y="914" width="92" height="32"/>
-    <text class="pathText" x="544" y="930">16 塔</text>
-    <rect class="pathBox" x="724" y="1092" width="92" height="32"/>
-    <text class="pathText" x="770" y="1108">17 星</text>
-    <rect class="pathBox" x="850" y="1202" width="92" height="32"/>
-    <text class="pathText" x="896" y="1218">18 月</text>
-    <rect class="pathBox" x="384" y="1092" width="92" height="32"/>
-    <text class="pathText" x="430" y="1108">19 太陽</text>
-    <rect class="pathBox" x="256" y="1202" width="92" height="32"/>
-    <text class="pathText" x="302" y="1218">20 審判</text>
-    <rect class="pathBox" x="612" y="1294" width="92" height="32"/>
-    <text class="pathText" x="658" y="1310">21 世界</text>
+  <line
+     class="path"
+     x1="600"
+     y1="180"
+     x2="940"
+     y2="340"
+     id="line26" />
+  <line
+     class="path"
+     x1="600"
+     y1="180"
+     x2="260"
+     y2="340"
+     id="line28" />
+  <line
+     class="path"
+     x1="600"
+     y1="180"
+     x2="600"
+     y2="660"
+     id="line30" />
+  <line
+     class="path"
+     x1="940"
+     y1="340"
+     x2="260"
+     y2="340"
+     id="line32" />
+  <line
+     class="path"
+     x1="940"
+     y1="340"
+     x2="600"
+     y2="660"
+     id="line34" />
+  <line
+     class="path"
+     x1="940"
+     y1="340"
+     x2="940"
+     y2="660"
+     id="line36" />
+  <line
+     class="path"
+     x1="260"
+     y1="340"
+     x2="600"
+     y2="660"
+     id="line38" />
+  <line
+     class="path"
+     x1="260"
+     y1="340"
+     x2="260"
+     y2="660"
+     id="line40" />
+  <line
+     class="path"
+     x1="940"
+     y1="660"
+     x2="260"
+     y2="660"
+     id="line42" />
+  <line
+     class="path"
+     x1="940"
+     y1="660"
+     x2="600"
+     y2="660"
+     id="line44" />
+  <line
+     class="path"
+     x1="940"
+     y1="660"
+     x2="940"
+     y2="980"
+     id="line46" />
+  <line
+     class="path"
+     x1="260"
+     y1="660"
+     x2="600"
+     y2="660"
+     id="line48" />
+  <line
+     class="path"
+     x1="260"
+     y1="660"
+     x2="260"
+     y2="980"
+     id="line50" />
+  <line
+     class="path"
+     x1="600"
+     y1="660"
+     x2="940"
+     y2="980"
+     id="line52" />
+  <line
+     class="path"
+     x1="600"
+     y1="660"
+     x2="260"
+     y2="980"
+     id="line54" />
+  <line
+     class="path"
+     x1="600"
+     y1="660"
+     x2="600"
+     y2="1210"
+     id="line56" />
+  <line
+     class="path"
+     x1="940"
+     y1="980"
+     x2="260"
+     y2="980"
+     id="line58" />
+  <line
+     class="path"
+     x1="940"
+     y1="980"
+     x2="600"
+     y2="1210"
+     id="line60" />
+  <line
+     class="path"
+     x1="940"
+     y1="980"
+     x2="600"
+     y2="1400"
+     id="line62" />
+  <line
+     class="path"
+     x1="260"
+     y1="980"
+     x2="600"
+     y2="1210"
+     id="line64" />
+  <line
+     class="path"
+     x1="260"
+     y1="980"
+     x2="600"
+     y2="1400"
+     id="line66" />
+  <line
+     class="path"
+     x1="600"
+     y1="1210"
+     x2="600"
+     y2="1400"
+     id="line68" />
+  <rect
+     class="pathBox"
+     x="722"
+     y="222"
+     width="92"
+     height="32"
+     id="rect70" />
+  <text
+     class="pathText"
+     x="768"
+     y="238"
+     id="text72">0 愚者</text>
+  <rect
+     class="pathBox"
+     x="386"
+     y="222"
+     width="92"
+     height="32"
+     id="rect74" />
+  <text
+     class="pathText"
+     x="432"
+     y="238"
+     id="text76">1 魔術師</text>
+  <rect
+     class="pathBox"
+     x="552.05359"
+     y="275.93668"
+     width="98"
+     height="32"
+     id="rect78" />
+  <text
+     class="pathText"
+     x="601.05359"
+     y="291.93668"
+     id="text80">2 女教皇</text>
+  <rect
+     class="pathBox"
+     x="433.93668"
+     y="323.06375"
+     width="92"
+     height="32"
+     id="rect82" />
+  <text
+     class="pathText"
+     x="479.93668"
+     y="339.06375"
+     id="text84">3 女帝</text>
+  <rect
+     class="pathBox"
+     x="744"
+     y="488"
+     width="92"
+     height="32"
+     id="rect86" />
+  <text
+     class="pathText"
+     x="790"
+     y="504"
+     id="text88">4 皇帝</text>
+  <rect
+     class="pathBox"
+     x="978"
+     y="492"
+     width="92"
+     height="32"
+     id="rect90" />
+  <text
+     class="pathText"
+     x="1024"
+     y="508"
+     id="text92">5 教皇</text>
+  <rect
+     class="pathBox"
+     x="362"
+     y="488"
+     width="92"
+     height="32"
+     id="rect94" />
+  <text
+     class="pathText"
+     x="408"
+     y="504"
+     id="text96">6 恋人</text>
+  <rect
+     class="pathBox"
+     x="128"
+     y="492"
+     width="92"
+     height="32"
+     id="rect98" />
+  <text
+     class="pathText"
+     x="174"
+     y="508"
+     id="text100">7 戦車</text>
+  <rect
+     class="pathBox"
+     x="646"
+     y="520"
+     width="92"
+     height="32"
+     id="rect102" />
+  <text
+     class="pathText"
+     x="692"
+     y="536"
+     id="text104">8 力</text>
+  <rect
+     class="pathBox"
+     x="724"
+     y="632"
+     width="92"
+     height="32"
+     id="rect106" />
+  <text
+     class="pathText"
+     x="770"
+     y="648"
+     id="text108">9 隠者</text>
+  <rect
+     class="pathBox"
+     x="970"
+     y="810"
+     width="116"
+     height="32"
+     id="rect110" />
+  <text
+     class="pathText"
+     x="1028"
+     y="826"
+     id="text112">10 運命の輪</text>
+  <rect
+     class="pathBox"
+     x="384"
+     y="632"
+     width="92"
+     height="32"
+     id="rect114" />
+  <text
+     class="pathText"
+     x="430"
+     y="648"
+     id="text116">11 正義</text>
+  <rect
+     class="pathBox"
+     x="70.43605"
+     y="810"
+     width="150"
+     height="32"
+     id="rect118" />
+  <text
+     class="pathText"
+     x="145.43605"
+     y="826"
+     id="text120">12 吊るされた男</text>
+  <rect
+     class="pathBox"
+     x="726"
+     y="810"
+     width="92"
+     height="32"
+     id="rect122" />
+  <text
+     class="pathText"
+     x="772"
+     y="826"
+     id="text124">13 死神</text>
+  <rect
+     class="pathBox"
+     x="556.67078"
+     y="812.27692"
+     width="92"
+     height="32"
+     id="rect126" />
+  <text
+     class="pathText"
+     x="602.67078"
+     y="828.27692"
+     id="text128">14 節制</text>
+  <rect
+     class="pathBox"
+     x="384"
+     y="810"
+     width="92"
+     height="32"
+     id="rect130" />
+  <text
+     class="pathText"
+     x="430"
+     y="826"
+     id="text132">15 悪魔</text>
+  <rect
+     class="pathBox"
+     x="471.67032"
+     y="963.49976"
+     width="92"
+     height="32"
+     id="rect134" />
+  <text
+     class="pathText"
+     x="517.67035"
+     y="979.49976"
+     id="text136">16 塔</text>
+  <rect
+     class="pathBox"
+     x="724"
+     y="1092"
+     width="92"
+     height="32"
+     id="rect138" />
+  <text
+     class="pathText"
+     x="770"
+     y="1108"
+     id="text140">17 星</text>
+  <rect
+     class="pathBox"
+     x="758.37274"
+     y="1217.7979"
+     width="92"
+     height="32"
+     id="rect142" />
+  <text
+     class="pathText"
+     x="804.37274"
+     y="1233.7979"
+     id="text144">18 月</text>
+  <rect
+     class="pathBox"
+     x="384"
+     y="1092"
+     width="92"
+     height="32"
+     id="rect146" />
+  <text
+     class="pathText"
+     x="430"
+     y="1108"
+     id="text148">19 太陽</text>
+  <rect
+     class="pathBox"
+     x="347.62726"
+     y="1211.4786"
+     width="92"
+     height="32"
+     id="rect150" />
+  <text
+     class="pathText"
+     x="393.62726"
+     y="1227.4786"
+     id="text152">20 審判</text>
+  <rect
+     class="pathBox"
+     x="612"
+     y="1294"
+     width="92"
+     height="32"
+     id="rect154" />
+  <text
+     class="pathText"
+     x="658"
+     y="1310"
+     id="text156">21 世界</text>
+  <g
+     id="g166">
+    <circle
+       class="node"
+       cx="600"
+       cy="180"
+       r="82"
+       id="circle160" />
+    <text
+       class="label jp"
+       x="600"
+       y="174"
+       id="text162">ケテル</text>
+    <text
+       class="label sub"
+       x="600"
+       y="211"
+       id="text164">王冠</text>
   </g>
-
-  <g>
-    <circle class="node" cx="600" cy="180" r="82"/>
-    <text class="label jp" x="600" y="174">ケテル</text>
-    <text class="label sub" x="600" y="211">王冠</text>
+  <g
+     id="g174">
+    <circle
+       class="node"
+       cx="940"
+       cy="340"
+       r="82"
+       id="circle168" />
+    <text
+       class="label jp"
+       x="940"
+       y="334"
+       id="text170">コクマー</text>
+    <text
+       class="label sub"
+       x="940"
+       y="371"
+       id="text172">知恵</text>
   </g>
-  <g>
-    <circle class="node" cx="940" cy="340" r="82"/>
-    <text class="label jp" x="940" y="334">コクマー</text>
-    <text class="label sub" x="940" y="371">知恵</text>
+  <g
+     id="g182">
+    <circle
+       class="node"
+       cx="260"
+       cy="340"
+       r="82"
+       id="circle176" />
+    <text
+       class="label jp"
+       x="260"
+       y="334"
+       id="text178">ビナー</text>
+    <text
+       class="label sub"
+       x="260"
+       y="371"
+       id="text180">理解</text>
   </g>
-  <g>
-    <circle class="node" cx="260" cy="340" r="82"/>
-    <text class="label jp" x="260" y="334">ビナー</text>
-    <text class="label sub" x="260" y="371">理解</text>
+  <g
+     id="g190">
+    <circle
+       class="node"
+       cx="940"
+       cy="660"
+       r="82"
+       id="circle184" />
+    <text
+       class="label jp"
+       x="940"
+       y="654"
+       id="text186">ケセド</text>
+    <text
+       class="label sub"
+       x="940"
+       y="691"
+       id="text188">慈悲</text>
   </g>
-  <g>
-    <circle class="node" cx="940" cy="660" r="82"/>
-    <text class="label jp" x="940" y="654">ケセド</text>
-    <text class="label sub" x="940" y="691">慈悲</text>
+  <g
+     id="g198">
+    <circle
+       class="node"
+       cx="260"
+       cy="660"
+       r="82"
+       id="circle192" />
+    <text
+       class="label jp"
+       x="260"
+       y="654"
+       id="text194">ゲブラー</text>
+    <text
+       class="label sub"
+       x="260"
+       y="691"
+       id="text196">峻厳</text>
   </g>
-  <g>
-    <circle class="node" cx="260" cy="660" r="82"/>
-    <text class="label jp" x="260" y="654">ゲブラー</text>
-    <text class="label sub" x="260" y="691">峻厳</text>
+  <g
+     id="g206">
+    <circle
+       class="node"
+       cx="600"
+       cy="660"
+       r="100"
+       id="circle200" />
+    <text
+       class="label jp"
+       x="600"
+       y="654"
+       id="text202">ティファレト</text>
+    <text
+       class="label sub"
+       x="600"
+       y="691"
+       id="text204">調和</text>
   </g>
-  <g>
-    <circle class="node" cx="600" cy="660" r="100"/>
-    <text class="label jp" x="600" y="654">ティファレト</text>
-    <text class="label sub" x="600" y="691">調和</text>
+  <g
+     id="g214">
+    <circle
+       class="node"
+       cx="940"
+       cy="980"
+       r="82"
+       id="circle208" />
+    <text
+       class="label jp"
+       x="940"
+       y="974"
+       id="text210">ネツァク</text>
+    <text
+       class="label sub"
+       x="940"
+       y="1011"
+       id="text212">感情</text>
   </g>
-  <g>
-    <circle class="node" cx="940" cy="980" r="82"/>
-    <text class="label jp" x="940" y="974">ネツァク</text>
-    <text class="label sub" x="940" y="1011">感情</text>
+  <g
+     id="g222">
+    <circle
+       class="node"
+       cx="260"
+       cy="980"
+       r="82"
+       id="circle216" />
+    <text
+       class="label jp"
+       x="260"
+       y="974"
+       id="text218">ホド</text>
+    <text
+       class="label sub"
+       x="260"
+       y="1011"
+       id="text220">知性</text>
   </g>
-  <g>
-    <circle class="node" cx="260" cy="980" r="82"/>
-    <text class="label jp" x="260" y="974">ホド</text>
-    <text class="label sub" x="260" y="1011">知性</text>
+  <g
+     id="g230">
+    <circle
+       class="node"
+       cx="600"
+       cy="1210"
+       r="82"
+       id="circle224" />
+    <text
+       class="label jp"
+       x="600"
+       y="1204"
+       id="text226">イェソド</text>
+    <text
+       class="label sub"
+       x="600"
+       y="1241"
+       id="text228">基盤</text>
   </g>
-  <g>
-    <circle class="node" cx="600" cy="1210" r="82"/>
-    <text class="label jp" x="600" y="1204">イェソド</text>
-    <text class="label sub" x="600" y="1241">基盤</text>
+  <g
+     id="g238">
+    <circle
+       class="node"
+       cx="600"
+       cy="1400"
+       r="82"
+       id="circle232" />
+    <text
+       class="label jp"
+       x="600"
+       y="1394"
+       id="text234">マルクト</text>
+    <text
+       class="label sub"
+       x="600"
+       y="1431"
+       id="text236">現実</text>
   </g>
-  <g>
-    <circle class="node" cx="600" cy="1400" r="82"/>
-    <text class="label jp" x="600" y="1394">マルクト</text>
-    <text class="label sub" x="600" y="1431">現実</text>
-  </g>
-
-  <text class="label note" x="600" y="1564">このWiki用の概略図。22本の線は大アルカナに対応する小径。</text>
+  <text
+     class="label note"
+     x="600"
+     y="1564"
+     id="text240">このWiki用の概略図。22本の線は大アルカナに対応する小径。</text>
 </svg>
